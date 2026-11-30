@@ -6862,6 +6862,47 @@
   "2126876709853270405": {
    "date": "2026-11-29",
    "result": "not_recommendation"
+  },
+  "2127439151398355419": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127361428495688108": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127339121345749309": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127338908522582372": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127338115471941864": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127311657861005503": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127311313315709336": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127289020614836392": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
+  },
+  "2127525579046216107": {
+   "date": "2026-11-30",
+   "result": "processed",
+   "author": "eXk1f4boQvre"
+  },
+  "2127365114341007499": {
+   "date": "2026-11-30",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -6999,6 +7040,11 @@
    "verdict": "fan",
    "name": "tokojapan0326",
    "date": "2026-11-03"
+  },
+  "1852523672004956160": {
+   "verdict": "fan",
+   "name": "eXk1f4boQvre",
+   "date": "2026-11-30"
   }
  },
  "seeds": {}
