@@ -7071,6 +7071,67 @@
   "2128684404356866198": {
    "date": "2026-12-04",
    "result": "not_recommendation"
+  },
+  "2129140216506298705": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129012426335285373": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129008900926312819": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2128993328662503606": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129290878388928692": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129215202092868025": {
+   "date": "2026-12-05",
+   "result": "processed",
+   "author": "nekochangod_"
+  },
+  "2129181044054364473": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129179036622655598": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129172844458524703": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129164380885712988": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129142482156019876": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129054036578234661": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2129036365459558555": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2128989227962745207": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
+  },
+  "2128988121903821238": {
+   "date": "2026-12-05",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -7213,6 +7274,11 @@
    "verdict": "fan",
    "name": "eXk1f4boQvre",
    "date": "2026-11-30"
+  },
+  "1732842125778427906": {
+   "verdict": "fan",
+   "name": "nekochangod_",
+   "date": "2026-12-05"
   }
  },
  "seeds": {}
