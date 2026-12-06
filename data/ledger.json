@@ -7132,6 +7132,67 @@
   "2128988121903821238": {
    "date": "2026-12-05",
    "result": "not_recommendation"
+  },
+  "2129635361160855887": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129420055402402183": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129394969903538245": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129606711120150912": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129603861501685798": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129583215040139334": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129578081140838720": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129568967664849231": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129539362304213323": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129510239259246966": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129493824187900016": {
+   "date": "2026-12-06",
+   "result": "processed",
+   "author": "omayu_shumi"
+  },
+  "2129476250649633257": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129460428267036841": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129459265773740406": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
+  },
+  "2129445903035760707": {
+   "date": "2026-12-06",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -7279,6 +7340,11 @@
    "verdict": "fan",
    "name": "nekochangod_",
    "date": "2026-12-05"
+  },
+  "2096389443976654848": {
+   "verdict": "fan",
+   "name": "omayu_shumi",
+   "date": "2026-12-06"
   }
  },
  "seeds": {}
