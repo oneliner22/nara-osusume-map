@@ -7449,6 +7449,99 @@
   "2131168370880139267": {
    "date": "2026-12-11",
    "result": "not_recommendation"
+  },
+  "2131649927809990922": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131649434195014104": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131552664593002789": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131873794428227976": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131762503982141634": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131755020861501473": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131751593171395057": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131739376711503962": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131734027904405858": {
+   "date": "2026-12-12",
+   "result": "processed",
+   "author": "monanan_301122"
+  },
+  "2131716424519602292": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131644622510477645": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131632893663535338": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131630030484902218": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131592094829728155": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131583709136707896": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131578925067452432": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131572752180302223": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131570334512058582": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131560198938697969": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131559156515819599": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131554028928835951": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131544316330070515": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
+  },
+  "2131527404061593627": {
+   "date": "2026-12-12",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -7601,6 +7694,11 @@
    "verdict": "fan",
    "name": "omayu_shumi",
    "date": "2026-12-06"
+  },
+  "1969343914231676928": {
+   "verdict": "fan",
+   "name": "monanan_301122",
+   "date": "2026-12-12"
   }
  },
  "seeds": {}

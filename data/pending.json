@@ -1,3 +1,12 @@
 {
- "items": []
+ "items": [
+  {
+   "name": "民族博物館",
+   "reason": "business_status=CLOSED_TEMPORARILY",
+   "hint": "奈良県",
+   "post": "https://x.com/monanan_301122/status/2131734027904405858",
+   "author": "monanan_301122",
+   "date": "2026-12-12"
+  }
+ ]
 }
