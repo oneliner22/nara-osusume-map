@@ -7542,6 +7542,107 @@
   "2131527404061593627": {
    "date": "2026-12-12",
    "result": "not_recommendation"
+  },
+  "2132846740659396797": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132502202975649974": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132501839178567762": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132418452178784417": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132127824207392972": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132073036677607565": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132051234324627629": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132832090177552844": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132811906163597665": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132798851937714301": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132669470531531189": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132625750016888936": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132502328397979718": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132463647809208773": {
+   "date": "2026-12-15",
+   "result": "processed",
+   "author": "Suu191"
+  },
+  "2132448442412859854": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132434459727130872": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132433064982872235": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132418097755922720": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132112115523871190": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132072547357446161": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132042228956885446": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132015140690333874": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132014581937848657": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2131919993524846653": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
+  },
+  "2132739006358241764": {
+   "date": "2026-12-15",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -7699,6 +7800,11 @@
    "verdict": "fan",
    "name": "monanan_301122",
    "date": "2026-12-12"
+  },
+  "1044053271088750592": {
+   "verdict": "fan",
+   "name": "Suu191",
+   "date": "2026-12-15"
   }
  },
  "seeds": {}
