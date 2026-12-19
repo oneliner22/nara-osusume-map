@@ -7991,6 +7991,76 @@
   "2133720740512117116": {
    "date": "2026-12-18",
    "result": "not_recommendation"
+  },
+  "2134324308227084306": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134323714141659341": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134249414097289404": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134159480275566677": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134233428111634510": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134232656732979206": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134220983842292179": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134217153796858348": {
+   "date": "2026-12-19",
+   "result": "processed",
+   "author": "mizu_dokei_pk"
+  },
+  "2134141526955688005": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134140106084937902": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134136028072206585": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134124005657583924": {
+   "date": "2026-12-19",
+   "result": "processed",
+   "author": "Suu191"
+  },
+  "2134119810736980218": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134102535082525082": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134095185231716552": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134076893037264912": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
+  },
+  "2134244053810393344": {
+   "date": "2026-12-19",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -8153,6 +8223,11 @@
    "verdict": "fan",
    "name": "Suu191",
    "date": "2026-12-15"
+  },
+  "1230424858112098305": {
+   "verdict": "fan",
+   "name": "mizu_dokei_pk",
+   "date": "2026-12-19"
   }
  },
  "seeds": {}
