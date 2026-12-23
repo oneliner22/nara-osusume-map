@@ -8493,6 +8493,23 @@
   "2135149787490206133": {
    "date": "2026-12-23",
    "result": "not_recommendation"
+  },
+  "2135843717437436242": {
+   "date": "2026-12-23",
+   "result": "not_recommendation"
+  },
+  "2135759477572067526": {
+   "date": "2026-12-23",
+   "result": "processed",
+   "author": "XqtfLYq3hX30738"
+  },
+  "2135744978165039599": {
+   "date": "2026-12-23",
+   "result": "not_recommendation"
+  },
+  "2135743687615558069": {
+   "date": "2026-12-23",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -8674,6 +8691,11 @@
   "1623968531787431937": {
    "verdict": "fan",
    "name": "sulley_photo",
+   "date": "2026-12-23"
+  },
+  "1687094645346783232": {
+   "verdict": "fan",
+   "name": "XqtfLYq3hX30738",
    "date": "2026-12-23"
   }
  },
