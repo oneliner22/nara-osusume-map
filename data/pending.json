@@ -1,3 +1,20 @@
 {
- "items": []
+ "items": [
+  {
+   "name": "近鉄奈良駅",
+   "reason": "places_no_match",
+   "hint": "駅地下 / お土産",
+   "post": "https://x.com/sulley_photo/status/2135181452203700677",
+   "author": "sulley_photo",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "奈良公園バスターミナル",
+   "reason": "low_confidence",
+   "hint": "奈良公園 / お土産",
+   "post": "https://x.com/sulley_photo/status/2135181452203700677",
+   "author": "sulley_photo",
+   "date": "2026-12-23"
+  }
+ ]
 }
