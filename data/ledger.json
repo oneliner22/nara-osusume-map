@@ -8510,6 +8510,111 @@
   "2135743687615558069": {
    "date": "2026-12-23",
    "result": "not_recommendation"
+  },
+  "2136035076064649495": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136012415502573969": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136012316466688092": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136150623108440221": {
+   "date": "2026-12-24",
+   "result": "processed",
+   "author": "blacknotebook8"
+  },
+  "2136147393867616394": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136111135783112958": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136106341391319479": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136078000462704925": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136072599570415882": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136062911089164755": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136055133910049088": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136051733516472617": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136046494461616597": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136038885985763513": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136033558905188369": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136023170054517187": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136010021737746904": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135987964010480034": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135950235075797311": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135946603764896167": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135931631429099639": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135902903672189223": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135890331594019235": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135882015996330331": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2135877274201469266": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
+  },
+  "2136150766431989849": {
+   "date": "2026-12-24",
+   "result": "not_recommendation"
   }
  },
  "authors": {
@@ -8697,6 +8802,11 @@
    "verdict": "fan",
    "name": "XqtfLYq3hX30738",
    "date": "2026-12-23"
+  },
+  "2075968144532000768": {
+   "verdict": "fan",
+   "name": "blacknotebook8",
+   "date": "2026-12-24"
   }
  },
  "seeds": {}
